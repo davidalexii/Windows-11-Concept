@@ -1,0 +1,155 @@
+        html {
+            font-family: 'Roboto', sans-serif;
+
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: black url(./images/wallhaven-vq3xd3_1920x1080.png) center/cover no-repeat;
+            user-select: none;
+        }
+
+        :root {
+            --width: 22px;
+            --height: 22px;
+            --width2: 14px;
+            --height2: 14px;
+            --gap: 5.5px;
+            --padding1: 8px;
+            --padding2: 6px;
+            --padding3: 10px;
+            --text-size: 11.5px;
+            --text-size2: 11px;
+            --border-radius: 18px;
+            --hover-bg: rgba(255, 255, 255, 0.1);
+            --press-bg: rgba(255, 255, 255, 0.2);
+        }
+
+        * {
+            /* border: solid 1px red; */
+        }
+
+        .taskbar {
+            position: fixed;
+            top: 20px;
+            width: calc(100% - 40px);
+            background: rgba(0, 0, 0, 0.5);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            outline: solid 2.5px rgba(255, 255, 255, 0.1);
+            outline-offset: -2.5px;
+            border-radius: var(--border-radius);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--padding1);
+            box-sizing: border-box;
+            gap: var(--gap);
+        }
+
+        .right {
+            
+            display: flex;
+            align-items: center;
+        }
+
+        .left,
+        .pinned-apps {
+            display: flex;
+            align-items: center;
+            gap: var(--gap);
+        }
+
+        
+        .button {
+            padding: var(--padding2);
+            border-radius: calc(var(--border-radius) - var(--padding1));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 300ms;
+        }
+
+        .button-2 {
+            padding: var(--padding3);
+            border-radius: calc(var(--border-radius) - var(--padding1));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: 300ms;
+        }
+
+        .search {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 10px 16px;
+            border-radius: calc(var(--border-radius) - var(--padding1));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: 300ms;
+            outline: solid 2px rgba(255, 255, 255, 0.05);
+            outline-offset: -2px;
+        }
+
+        
+        .button:hover,
+        .button-2:hover,
+        .search:hover {
+            background-color: var(--hover-bg);
+            cursor: pointer;
+        }
+
+        .button:active,
+        .button-2:active,
+        .search:active {
+            background-color: var(--press-bg);
+
+            .icon {
+                fill: rgba(255, 255, 255, 0.8);
+                scale: 0.90;
+            }
+
+            .icon-2 {
+                fill: rgba(255, 255, 255, 0.8);
+                scale: 0.90;
+            }
+
+            .text {
+                color: rgba(255, 255, 255, 0.8);
+                scale: 0.90;
+            }
+        }
+
+        .icon {
+            width: var(--width);
+            height: var(--height);
+            fill: rgba(255, 255, 255, 0.65);
+            transition: 300ms;
+        }
+
+        .icon-2 {
+            width: var(--width2);
+            height: var(--height2);
+            fill: rgba(255, 255, 255, 0.65);
+            transition: 300ms;
+        }
+
+        .text {
+            color: rgba(255, 255, 255, 0.45);
+            font-size: var(--text-size);
+            font-weight: 600;
+            transition: 300ms;
+        }
+
+        .text-2 {
+            color: rgba(255, 255, 255, 0.45);
+            font-size: var(--text-size2);
+            font-weight: 500;
+        }
+       
